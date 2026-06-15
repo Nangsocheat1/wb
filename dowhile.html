@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Javascript do while() lob</h1>
+    <script>
+        let i=1;
+        let odd='';
+        let even='';
+        do{
+            if (i % 2==0) {
+                even += i + ", ";
+            } else {
+                odd += i + ", ";
+            }
+        i++;
+        }while (i<=10);
+        document.write(odd.substring(0,odd.length-2) +" is odd number<br>");
+        document.write(even.substring(0,even.length-2) +" is even number");
+</script>
+</body>
+</html>
